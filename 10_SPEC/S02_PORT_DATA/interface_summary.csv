@@ -1,0 +1,41 @@
+Top,InterfaceGroup,PortCount
+nvmc_top,clock/reset,3
+nvmc_top,apb_sl (NVMC CSR),8
+nvmc_top,apb_sl_cryp,0
+nvmc_top,axi_s_cfg,29
+nvmc_top,axi_s_msix,34
+nvmc_top,axi_s (Host BAR),31
+nvmc_top,dp0_axi_m_h,32
+nvmc_top,dp1_axi_m_h,32
+nvmc_top,cmb_axi_m_h,32
+nvmc_top,axi_m_m_cmd,30
+nvmc_top,axi_m_m_data,30
+nvmc_top,drbb/ldm NAND,44
+nvmc_top,nfc release,16
+nvmc_top,pcie reg/intx,8
+nvmc_top,encryp/decryp,30
+nvmc_top,media_aes_cfg,11
+nvmc_top,media_aes_apb,11
+nvmc_top,nvmc_intr,1
+nvmc_top,pcie6 aer/flr/fatal,13
+nvmc_top,sram/dft,11
+nvmc_sub,clock/reset,3
+nvmc_sub,apb_sl (NVMC CSR),8
+nvmc_sub,apb_sl_cryp,8
+nvmc_sub,axi_s_cfg,29
+nvmc_sub,axi_s_msix,34
+nvmc_sub,axi_s (Host BAR),31
+nvmc_sub,dp0_axi_m_h,32
+nvmc_sub,dp1_axi_m_h,32
+nvmc_sub,cmb_axi_m_h,32
+nvmc_sub,axi_m_m_cmd,30
+nvmc_sub,axi_m_m_data,30
+nvmc_sub,drbb/ldm NAND,44
+nvmc_sub,nfc release,16
+nvmc_sub,pcie reg/intx,8
+nvmc_sub,encryp/decryp,0
+nvmc_sub,media_aes_cfg,11
+nvmc_sub,media_aes_apb,11
+nvmc_sub,nvmc_intr,1
+nvmc_sub,pcie6 aer/flr/fatal,13
+nvmc_sub,sram/dft,11

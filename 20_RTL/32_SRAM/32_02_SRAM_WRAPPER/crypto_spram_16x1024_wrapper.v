@@ -1,0 +1,37 @@
+`include "nvmc_sram_map.svh"
+
+module crypto_spram_16x1024_wrapper
+(
+      input             slp_i,
+      input             sd_i,
+
+      input  [1:0]      rtsel_1prf_i,
+      input  [1:0]      wtsel_1prf_i,
+      input             dslplv_i,
+      input             clk_i,
+      input             csb_i,
+      input             wen_i,
+
+      input             dft_scan_en_i,
+      input             dft_mbist_mode_i,
+      input             dft_scan_mode_i,
+
+      input  [4-1:0]    a_i,
+      input  [1024-1:0] d_i,
+      output [1024-1:0] q_o
+);
+
+`NVMC_SRAM_SP #(
+        .DEPTH  (16  ),
+        .WIDTH  (1024),
+        .ADDR_W (4   )
+    ) u_mem (
+        .clk   (clk_i),
+        .csb_n (csb_i),
+        .wen_n (wen_i),
+        .a     (a_i  ),
+        .d     (d_i  ),
+        .q     (q_o  )
+    );
+
+endmodule

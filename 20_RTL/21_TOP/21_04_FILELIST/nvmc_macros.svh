@@ -1,0 +1,7 @@
+`include "pcie_cap_addr.vh"
+`include "nvmc_sq_def.svh"
+`include "nvmc_dma_def.svh"
+`include "nvmc_drbb_def.svh"
+`include "nvmc_itv_def.svh"
+`include "nvmc_encrypt_def.svh"
+`include "nvmc_pichk_def.svh"
